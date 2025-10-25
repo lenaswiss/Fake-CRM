@@ -1,0 +1,16 @@
+[
+  {
+    "id": "7c2e93d3-a5be-4c76-8c45-327fa56d16a8",
+    "name": "Acme Corp",
+    "industry": null,
+    "phone": null,
+    "createdAt": "2025-10-26T08:32:58.717Z"
+  },
+  {
+    "id": "61fa1239-c329-4ba0-9a19-4fc8eaa82d31",
+    "name": "Star Corp",
+    "industry": "Softwaer development",
+    "phone": "555-1000",
+    "createdAt": "2025-10-26T08:53:35.375Z"
+  }
+]
